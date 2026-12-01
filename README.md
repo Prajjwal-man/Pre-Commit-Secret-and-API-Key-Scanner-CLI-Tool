@@ -60,3 +60,5 @@ thresholds.
 SecretGuard makes no network requests and collects no telemetry. Detected
 values are masked before they enter findings or output. Git is invoked with
 argument lists and without a shell.
+
+# HAHAHAHA
